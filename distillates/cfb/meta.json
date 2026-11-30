@@ -1,7 +1,7 @@
 {
- "as_of": "2026-11-29",
+ "as_of": "2026-11-30",
  "source": "api.collegefootballdata.com /games",
- "games_total": 7582,
+ "games_total": 7581,
  "data_through": "2026-11-29",
  "teams_profiled": 714,
  "sia_note": "Free-tier friendly: one bulk call per season, nightly in season only."
