@@ -1,8 +1,8 @@
 {
- "as_of": "2026-12-21",
+ "as_of": "2026-12-28",
  "source": "football-data.co.uk season CSVs",
- "games_total": 5565,
- "data_through": "2026-12-14",
+ "games_total": 5616,
+ "data_through": "2026-12-21",
  "teams_profiled": 120,
  "sia_note": "Odds columns preserved in data/soccer_clubs/raw for market-calibration layer. Offseason until mid-Aug: weekly cron adequate."
 }
